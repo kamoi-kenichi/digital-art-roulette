@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&display=swap');
+
+body {
+  font-family: 'M PLUS Rounded 1c', sans-serif;
+  background-color: #faf8f4;
+  color: #3a3a3a;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+header {
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+header h1 {
+  font-family: 'MyCustomFont', sans-serif;
+  font-size: 2.5rem;
+  color: #9a8c98;
+  margin: 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+#theme-output {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+#result-card {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+  border: 2px solid #e9e2dc;
+}
+
+button {
+  font-family: 'MyCustomFont', sans-serif;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  border: 2px solid #9a8c98;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #3a3a3a;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 160px;
+  text-align: center;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+#re-roll {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 1rem;
+  color: #3a3a3a;
+}
+
+.deco-garland {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+
+  background-image: url('../img/Garland.jpg');
+  background-repeat: repeat-x;
+  background-size: contain;
+  background-position: top center;
+
+  mix-blend-mode: multiply;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.deco-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 180px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.deco-houses {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: multiply;
+  opacity: 0.15;
+}
+
+.deco-houses {
+  background-image: url('../img/deco-houses.jpg');
+  background-repeat: repeat-x;
+  background-position: bottom center;
+  background-size: auto 80%;
+}
+
+.deco-birds {
+  position: absolute;
+  top: -15px;
+  right: -40px;
+  width: 60px;
+  height: 60px;
+  background-image: url('../img/deco-birds.jpg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+#theme-output {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.deco-balloon,
+.deco-flower {
+  position: absolute;
+  mix-blend-mode: multiply;
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.deco-balloon {
+  top: -60px;
+  left: -125px;
+  width: 230px;
+  height: 230px;
+  background-image: url('../img/deco-balloon.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.deco-flower {
+  bottom: -30px;
+  right: -104px;
+  width: 160px;
+  height: 100px;
+  background-image: url('../img/deco-flower.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+@media screen and (min-width: 768px) {
+  .deco-birds {
+    width: 70px;
+    height: 70px;
+    top: -12px;
+    right: -55px;
+  }
+
+  .deco-balloon {
+    width: 280px;
+    height: 280px;
+    top: -70px;
+    left: -150px;
+  }
+
+  .deco-flower {
+    width: 200px;
+    height: 125px;
+    bottom: -40px;
+    right: -130px;
+  }
+}
